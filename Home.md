@@ -14,3 +14,7 @@
 * Bombs: Player Lose
 
 <p>After a win or a loss, the player will be greeted with the corresponding message below the slots machine display in large text. The game can then be reset by pressing KEY[0] on the board.</p>
+
+<h2>Development</h2>
+
+<p>Project development and problem solving was broken into three distinct phases: **display**, **project flow**, and **imagery**.</p>
