@@ -2,7 +2,8 @@
 <div align = "center"><h2>Chris Lallo & Mark Copeland</h2></div>
 
 <h2>Overview</h2>
-<p>This is an implementation of a classic slots machine using Verilog, intended for play on the DE2-115. After launching the game, players will be met with a three-partition slot display, prompting for user input. Users can press KEY[1] on the board to initiate the game. Players start with $50. After a key press, the user will be charged $5, and the machine will spin multiple times, before coming to a stop. If the cash balance reaches $0, the player loses. Likewise, if the cash balance reaches $100, the player wins. If three matches are spun, the user will be rewarded (or lose) according to the legend below.</p>
+<p>This is an implementation of a classic slots machine using Verilog, intended for play on the DE2-115. After launching the game, players will be met with a three-partition slot display, prompting for user input. Users can press KEY[1] on the board to initiate the game.</p>
+<p>Players start with $50. After a key press, the user will be charged $5, and the machine will spin multiple times, before coming to a stop. If the cash balance reaches $0, the player loses. Likewise, if the cash balance reaches $100, the player wins. If three matches are spun, the user will be rewarded (or lose) according to the legend below.</p>
 
 * Sevens: $5
 * Lemons: $10
