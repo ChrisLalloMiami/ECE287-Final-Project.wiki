@@ -12,3 +12,5 @@
 * Dollar Signs: $75
 * Lightning Bolts: Player Win
 * Bombs: Player Lose
+
+<p>After a win or a loss, the player will be greeted with the corresponding message below the slots machine display in large text. The game can then be reset by pressing KEY[0] on the board.</p>
