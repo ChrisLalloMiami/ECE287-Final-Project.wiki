@@ -17,4 +17,4 @@
 
 <h2>Development</h2>
 
-<p>Project development and problem solving was broken into three distinct phases: **display**, **project flow**, and **imagery**.</p>
+<p>Project development and problem solving was broken into three distinct phases: <b>display</b>, <b>project flow</b>, and <b>imagery</b>.</p>
