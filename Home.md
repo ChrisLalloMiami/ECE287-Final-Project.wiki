@@ -1,1 +1,1 @@
-<div style="margin: auto"><h1>Verilog Slots Machine</h1></div>
+<div style="text-align: center"><h1>Verilog Slots Machine</h1></div>
