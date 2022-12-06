@@ -68,8 +68,7 @@ endmodule
 
 
 
-<p>Players have a <h:frac> 
-n='1' d='x+$a' </h:frac>Since <i>Bomb</i> occupies multiple values, the user has a higher probability of rolling three bombs.</p>
+<p>Players have a <i>(1/8)<sup>3</sup></i> chance of rolling any three matches and a <i>(1/4)<sup>3</sup></i> chance of rolling three <i>Bombs</i>, since <i>Bomb</i> occupies multiple values.</p>
 
 <p>This process is looped seven times, depicting the spinning of the slots machine, until a final outcome is determined for each slot. $5 is deducted from the user's cash balance and, if a win or lose condition is met, the corresponding action is taken. If the cash balance is still within the boundaries, the program again waits for user input. Otherwise, the program exits and displays the outcome to the user.</p>
 
