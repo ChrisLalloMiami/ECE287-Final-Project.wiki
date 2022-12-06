@@ -43,7 +43,33 @@
     <li>Bomb</li>
 </ol>
 
-<p>Since <i>Bomb</i> occupies multiple values, the user has a higher probability of rolling three bombs.
+<p>Pseduo-random number generation is handled as follows:</p>
+
+```verilog
+module random_number(clk, rst, o);
+	input clk, rst;
+	output reg [2:0]o;
+	reg [31:0]ff;
+	
+	always @(posedge clk or negedge rst)
+	begin
+	    if (rst == 1'b0)
+	        ff <= 32'd1;
+	    else
+	        ff <= {ff[30:24], ff[2] ^ ff[23] ^ ff[11],
+		       ff[22:16], ff[14] ^ ff[20] ^ ff[5],
+		       ff[14:8], ff[13] ^ ff[19] ^ ff[7],
+		       ff[6:0], ff[26] ^ ff[3] ^ ff[29]};										
+	end
+	always @(*)
+	    o = {ff[25], ff[3], ff[19]}; // Only using 3 bits (decimal 0-7) for slots machine.
+endmodule
+```
+
+
+
+<p>Players have a <h:frac> 
+n='1' d='x+$a' </h:frac>Since <i>Bomb</i> occupies multiple values, the user has a higher probability of rolling three bombs.</p>
 
 <p>This process is looped seven times, depicting the spinning of the slots machine, until a final outcome is determined for each slot. $5 is deducted from the user's cash balance and, if a win or lose condition is met, the corresponding action is taken. If the cash balance is still within the boundaries, the program again waits for user input. Otherwise, the program exits and displays the outcome to the user.</p>
 
