@@ -135,7 +135,7 @@ sevenImageStart = 9'd511;
 <p>The Verilog Slots Machine project incorporated multiple learning aspects, including pseudo-random number generation with linear feedback shift registers, finite state machine flow, and manipulation of outsourced modules.</p>
 
 <h2>Video Demonstration</h2>
-<p>A video demonstration of the project can be found <a href = "https://youtube.com/shorts/BthhNgHrNws?feature=share">here</a>.</p>
+<p>A video demonstration of the project can be found <a href = "https://www.youtube.com/shorts/LdKCuBrqVkw">here</a>.</p>
 
 <h2>Citations</h2>
 <p>The utilized VGA module can be found <a href = "https://github.com/Navash914/Verilog-HDL/tree/master/Lab7">here</a>, written by Naveed Ashfaq.</p>
