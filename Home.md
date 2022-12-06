@@ -149,9 +149,9 @@ EXIT_DRAW_SEVEN : NS = CHECK_STATE;
 
 ```verilog
 parameter sevenImageBits = 512'b/* 512 bits of pixels... */,
-sevenImageWidth = 5'd31,
-sevenImageHeight = 5'd16,
-sevenImageStart = 9'd511;
+          sevenImageWidth = 5'd31,
+          sevenImageHeight = 5'd16,
+          sevenImageStart = 9'd511;
 ```
 
 </br>
