@@ -132,7 +132,7 @@ sevenImageStart = 9'd511;
 </br>
 
 <h2>Conclusion</h2>
-<p></p>
+<p>The Verilog Slots Machine project incorporated multiple learning aspects, including pseudo-random number generation with linear feedback shift registers, finite state machine flow, and manipulation of outsourced modules.</p>
 
 <h2>Video Demonstration</h2>
 <p>A video demonstration of the project can be found <a href = "https://youtube.com/shorts/BthhNgHrNws?feature=share">here</a>.</p>
