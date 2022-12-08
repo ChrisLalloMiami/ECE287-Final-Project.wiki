@@ -43,7 +43,7 @@
     <li>Bomb</li>
 </ol>
 
-<p>Pseduo-random number generation is handled as follows:</p>
+<p>Pseduo-random number generation is performed with a linear feedback shift register, constructed using flip-flops. 32-bits are continuously shifted and operated on arbitrarily, until another 3 arbitrary bits are chosen for the output.</p>
 
 ```verilog
 module random_number(clk, rst, o);
